@@ -1,13 +1,71 @@
-# Leetcode
+# LeetCode Journey
 
-My LeetCode journey — solving coding problems in Java and C++, with organized solutions, explanations, and time & space complexity analysis.
+<p align="center">
+  <img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode problem solving" />
+  <img src="https://img.shields.io/badge/Language-C++%20%7C%20Java-blue?style=for-the-badge" alt="C++ and Java" />
+  <img src="https://img.shields.io/badge/Focus-DSA-success?style=for-the-badge" alt="Data structures and algorithms" />
+</p>
 
-## Solved Problems
+<p align="center">
+  A structured record of my Data Structures and Algorithms practice — solutions, explanations, and complexity analysis.
+</p>
 
-| # | Problem | Difficulty | Topics | Solutions |
-|---|---|---|---|---|
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | [C++](./0001-Two-Sum/CPP/README.md) |
+---
+
+## About This Repository
+
+This repository documents my progress as I solve problems on **[LeetCode](https://leetcode.com/)**. Solutions are organized by problem number and title, with separate folders for each programming language.
+
+My goal is to strengthen problem-solving skills, understand common algorithmic patterns, and build consistency through regular practice.
+
+## Progress
+
+| Metric | Count |
+|:--|--:|
+| Problems solved | **1** |
+| C++ solutions | **1** |
+| Java solutions | **0** |
+
+## Problem Tracker
+
+| # | Problem | Difficulty | Topics | Solution |
+|--:|:--|:--:|:--|:--|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | Array, Hash Table | [C++](./0001-Two-Sum/CPP/README.md) |
 
 ## Repository Structure
 
-Each problem has its own folder containing the problem overview and language-specific solutions. Each language folder includes the source code and an explanation with complexity analysis.
+```text
+Leetcode/
+├── 0001-Two-Sum/
+│   ├── README.md
+│   └── CPP/
+│       ├── README.md
+│       └── solution.cpp
+└── README.md
+```
+
+Each problem folder contains:
+- **Problem README:** problem link, difficulty, topics, and available solutions.
+- **Language folder:** source code and a language-specific explanation.
+- **Language README:** approach, time complexity, and space complexity.
+
+## Languages
+
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+</p>
+
+## How I Document Solutions
+
+For each problem, I aim to include:
+1. A clean and readable implementation.
+2. The algorithm or approach used.
+3. Time and space complexity.
+4. A link to the original LeetCode problem.
+
+---
+
+<p align="center">
+  <b>One problem at a time. Consistent practice, stronger fundamentals.</b>
+</p>
