@@ -22,8 +22,8 @@ My goal is to strengthen problem-solving skills, understand common algorithmic p
 
 | Metric | Count |
 |:--|--:|
-| Problems solved | **1** |
-| C++ solutions | **1** |
+| Problems solved | **2** |
+| C++ solutions | **2** |
 | Java solutions | **0** |
 
 ## Problem Tracker
@@ -31,12 +31,18 @@ My goal is to strengthen problem-solving skills, understand common algorithmic p
 | # | Problem | Difficulty | Topics | Solution |
 |--:|:--|:--:|:--|:--|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | Array, Hash Table | [C++](./0001-Two-Sum/CPP/README.md) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | Array, Hash Table | [C++](./0217-Contains-Duplicate/CPP/README.md) |
 
 ## Repository Structure
 
 ```text
 Leetcode/
 ├── 0001-Two-Sum/
+│   ├── README.md
+│   └── CPP/
+│       ├── README.md
+│       └── solution.cpp
+├── 0217-Contains-Duplicate/
 │   ├── README.md
 │   └── CPP/
 │       ├── README.md
