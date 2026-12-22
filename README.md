@@ -22,9 +22,9 @@ My goal is to strengthen problem-solving skills, understand common algorithmic p
 
 | Metric | Count |
 |:--|--:|
-| Problems solved | **2** |
+| Problems solved | **3** |
 | C++ solutions | **2** |
-| Java solutions | **0** |
+| Java solutions | **1** |
 
 ## Problem Tracker
 
@@ -32,6 +32,7 @@ My goal is to strengthen problem-solving skills, understand common algorithmic p
 |--:|:--|:--:|:--|:--|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | Array, Hash Table | [C++](./0001-Two-Sum/CPP/README.md) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | Array, Hash Table | [C++](./0217-Contains-Duplicate/CPP/README.md) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | Hash Table, String | [Java](./0242-Valid-Anagram/Java/README.md) |
 
 ## Repository Structure
 
@@ -47,6 +48,11 @@ Leetcode/
 │   └── CPP/
 │       ├── README.md
 │       └── solution.cpp
+├── 0242-Valid-Anagram/
+│   ├── README.md
+│   └── Java/
+│       ├── README.md
+│       └── Solution.java
 └── README.md
 ```
 
