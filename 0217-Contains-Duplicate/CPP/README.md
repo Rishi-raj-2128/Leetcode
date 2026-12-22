@@ -1,14 +1,33 @@
-# C++ Solution — Contains Duplicate
+# Contains Duplicate — C++ Solution
 
-**Approach:** Use an `unordered_set` to keep track of values already visited. For each number, check whether it is already in the set. If it is, a duplicate exists; otherwise, insert it.
+## Approach: Hash Set
 
-Reserving space for the input size helps reduce rehashing overhead.
+Use an `unordered_set` to store values that have already appeared. Before inserting each number, check whether it is already present. If it is, a duplicate has been found.
 
-## Complexity
+The call to `reserve(nums.size())` requests enough capacity in advance and can reduce rehashing overhead.
 
-- **Average time:** O(n), where n is the number of elements.
-- **Space:** O(n), for storing up to n distinct elements.
+## Algorithm
 
-## Code
+1. Create an empty `unordered_set<int>`.
+2. Reserve capacity for up to the input size.
+3. Traverse every number in the array.
+4. If the number is already in the set, return `true`.
+5. Otherwise, insert the number.
+6. If the loop finishes, return `false`.
 
-See [solution.cpp](./solution.cpp).
+## Complexity Analysis
+
+| Complexity | Result | Reason |
+|:--|:--|:--|
+| Average time | O(n) | Average O(1) lookup and insertion per element |
+| Auxiliary space | O(n) | The set can store up to n distinct values |
+
+## Source Code
+
+[Open solution.cpp](./solution.cpp)
+
+## Related Links
+
+- [LeetCode — Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)
+- [Problem overview](../README.md)
+- [Repository home](../../README.md)
