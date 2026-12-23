@@ -6,32 +6,33 @@
   <img src="https://img.shields.io/badge/Focus-DSA-success?style=for-the-badge" alt="Data structures and algorithms" />
 </p>
 
-<p align="center">A well-organized collection of my LeetCode solutions, approaches, and complexity analysis.</p>
+<p align="center">A structured collection of my LeetCode solutions, problem-solving approaches, and complexity analysis.</p>
 
 ---
 
 ## About
 
-This repository tracks my Data Structures and Algorithms practice. Every problem has its own folder, and each implemented language has a separate subfolder containing the source code and an explanation.
+This repository documents my Data Structures and Algorithms practice. Each problem has its own folder, and every language implementation is stored separately with its source code and explanation.
 
 ## Progress Dashboard
 
 | Metric | Count |
 |:--|--:|
 | Problems solved | **4** |
+| Total implementations | **5** |
 | C++ solutions | **3** |
 | Java solutions | **2** |
 
 ## Problem Index
 
-| # | Problem | Difficulty | Main Topics | Implementations |
+| # | Problem | Difficulty | Topics | Implementations |
 |--:|:--|:--:|:--|:--|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | Array, Hash Table | [C++](./0001-Two-Sum/CPP/) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | String, Two Pointers | [C++](./0125-Valid-Palindrome/CPP/) · [Java](./0125-Valid-Palindrome/Java/) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | Array, Hash Table | [C++](./0217-Contains-Duplicate/CPP/) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | String, Hash Table | [Java](./0242-Valid-Anagram/Java/) |
-| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | String, Two Pointers | [C++](./0125-Valid-Palindrome/CPP/) · [Java](./0125-Valid-Palindrome/Java/) |
 
-## Folder Structure
+## Repository Structure
 
 ```text
 Leetcode/
@@ -40,16 +41,19 @@ Leetcode/
 │   └── CPP/
 │       ├── README.md
 │       └── solution.cpp
+├── 0125-Valid-Palindrome/
+│   ├── README.md
+│   ├── CPP/
+│   │   ├── README.md
+│   │   └── solution.cpp
+│   └── Java/
+│       ├── README.md
+│       └── Solution.java
 ├── 0217-Contains-Duplicate/
 │   ├── README.md
 │   └── CPP/
 │       ├── README.md
 │       └── solution.cpp
-├── 0125-Valid-Palindrome/
-│   ├── README.md
-│   └── Java/
-│       ├── README.md
-│       └── Solution.java
 ├── 0242-Valid-Anagram/
 │   ├── README.md
 │   └── Java/
@@ -63,7 +67,7 @@ Leetcode/
 | README location | Purpose |
 |:--|:--|
 | Root `README.md` | Overall progress, problem index, and repository structure |
-| Problem folder `README.md` | Problem statement summary, metadata, and links to language solutions |
+| Problem folder `README.md` | Problem summary, metadata, complexity, and language links |
 | Language folder `README.md` | Approach, algorithm steps, complexity, and source-code link |
 
 ## Languages
@@ -76,7 +80,7 @@ Leetcode/
 ## Solution Standards
 
 Each solution is documented with:
-- A readable implementation.
+- Readable and organized source code.
 - The core idea and algorithm steps.
 - Time and auxiliary-space complexity.
 - A link to the original LeetCode problem.
