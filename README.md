@@ -19,7 +19,7 @@ This repository tracks my Data Structures and Algorithms practice. Every problem
 | Metric | Count |
 |:--|--:|
 | Problems solved | **4** |
-| C++ solutions | **2** |
+| C++ solutions | **3** |
 | Java solutions | **2** |
 
 ## Problem Index
@@ -29,7 +29,7 @@ This repository tracks my Data Structures and Algorithms practice. Every problem
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | Array, Hash Table | [C++](./0001-Two-Sum/CPP/) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | Array, Hash Table | [C++](./0217-Contains-Duplicate/CPP/) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | String, Hash Table | [Java](./0242-Valid-Anagram/Java/) |
-| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | String, Two Pointers | [Java](./0125-Valid-Palindrome/Java/) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | String, Two Pointers | [C++](./0125-Valid-Palindrome/CPP/) · [Java](./0125-Valid-Palindrome/Java/) |
 
 ## Folder Structure
 
