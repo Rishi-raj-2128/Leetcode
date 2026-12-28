@@ -18,10 +18,10 @@ This repository documents my Data Structures and Algorithms practice. Each probl
 
 | Metric | Count |
 |:--|--:|
-| Problems solved | **5** |
-| Total implementations | **7** |
+| Problems solved | **6** |
+| Total implementations | **8** |
 | C++ solutions | **4** |
-| Java solutions | **3** |
+| Java solutions | **4** |
 
 ## Problem Index
 
@@ -32,6 +32,7 @@ This repository documents my Data Structures and Algorithms practice. Each probl
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | Array, Hash Table | [C++](./0217-Contains-Duplicate/CPP/) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | String, Hash Table | [Java](./0242-Valid-Anagram/Java/) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 🟢 Easy | Array, Two Pointers | [C++](./0283-Move-Zeroes/CPP/) · [Java](./0283-Move-Zeroes/Java/) |
+| 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | 🟢 Easy | String, Two Pointers | [Java](./0344-Reverse-String/Java/) |
 
 ## Repository Structure
 
@@ -60,7 +61,7 @@ Leetcode/
 │   └── Java/
 │       ├── README.md
 │       └── Solution.java
-└── README.md
+├── 0344-Reverse-String/\n│   ├── README.md\n│   └── Java/\n│       ├── README.md\n│       └── Solution.java\n└── README.md
 ```
 
 ## README Guide
