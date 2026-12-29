@@ -18,10 +18,10 @@ This repository documents my Data Structures and Algorithms practice. Each probl
 
 | Metric | Count |
 |:--|--:|
-| Problems solved | **6** |
-| Total implementations | **8** |
+| Problems solved | **7** |
+| Total implementations | **9** |
 | C++ solutions | **4** |
-| Java solutions | **4** |
+| Java solutions | **5** |
 
 ## Problem Index
 
@@ -33,6 +33,7 @@ This repository documents my Data Structures and Algorithms practice. Each probl
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | String, Hash Table | [Java](./0242-Valid-Anagram/Java/) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 🟢 Easy | Array, Two Pointers | [C++](./0283-Move-Zeroes/CPP/) · [Java](./0283-Move-Zeroes/Java/) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | 🟢 Easy | String, Two Pointers | [Java](./0344-Reverse-String/Java/) |
+| 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 🟢 Easy | String, Two Pointers | [Java](./0392-Is-Subsequence/Java/) |
 
 ## Repository Structure
 
