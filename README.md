@@ -18,10 +18,10 @@ This repository documents my Data Structures and Algorithms practice. Each probl
 
 | Metric | Count |
 |:--|--:|
-| Problems solved | **9** |
-| Total implementations | **11** |
+| Problems solved | **10** |
+| Total implementations | **12** |
 | C++ solutions | **4** |
-| Java solutions | **7** |
+| Java solutions | **8** |
 
 ## Problem Index
 
@@ -30,6 +30,7 @@ This repository documents my Data Structures and Algorithms practice. Each probl
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | Array, Hash Table | [C++](./0001-Two-Sum/CPP/) |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | 🟢 Easy | Array, Two Pointers | [Java](./0026-Remove-Duplicates-from-Sorted-Array/Java/) |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | 🟢 Easy | Array, Two Pointers | [Java](./0027-Remove-Element/Java/) |
+| 80 | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | 🟡 Medium | Array, Two Pointers | [Java](./0080-Remove-Duplicates-from-Sorted-Array-II/Java/) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | String, Two Pointers | [C++](./0125-Valid-Palindrome/CPP/) · [Java](./0125-Valid-Palindrome/Java/) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | Array, Hash Table | [C++](./0217-Contains-Duplicate/CPP/) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | String, Hash Table | [Java](./0242-Valid-Anagram/Java/) |
@@ -56,7 +57,7 @@ Leetcode/
 │   └── Java/
 │       ├── README.md
 │       └── Solution.java
-├── 0125-Valid-Palindrome/
+├── 0080-Remove-Duplicates-from-Sorted-Array-II/\n│   ├── README.md\n│   └── Java/\n│       ├── README.md\n│       └── Solution.java\n├── 0125-Valid-Palindrome/
 │   ├── README.md
 │   ├── CPP/
 │   │   ├── README.md
